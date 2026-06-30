@@ -1,0 +1,43 @@
+# Spam Email Prediction
+
+print("===== Spam Email Prediction =====")
+
+# User Input
+subject = input("Enter Email Subject: ").lower()
+links = int(input("Enter Number of Links: "))
+attachments = int(input("Enter Number of Attachments: "))
+sender = input("Is the Sender Known? (yes/no): ").lower()
+
+# Prediction
+if ("win" in subject or "free" in subject or "offer" in subject) and links >= 2:
+    result = "Spam"
+
+elif sender == "no" and attachments > 0:
+    result = "Spam"
+
+else:
+    result = "Not Spam"
+
+# Display Result
+print("\n----- Prediction Result -----")
+print("Email Subject      :", subject)
+print("Number of Links    :", links)
+print("Attachments        :", attachments)
+print("Known Sender       :", sender)
+print("Prediction         :", result)
+
+      OUTPUT:
+
+===== Spam Email Prediction =====
+Enter Email Subject: win free gift
+Enter Number of Links: 3
+Enter Number of Attachments: 0
+Is the Sender Known? (yes/no): no
+
+----- Prediction Result -----
+Email Subject      : win free gift
+Number of Links    : 3
+Attachments        : 0
+Known Sender       : no
+Prediction         : Spam
+

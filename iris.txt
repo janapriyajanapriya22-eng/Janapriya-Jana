@@ -1,0 +1,43 @@
+# Iris Flower Classification using If-Else
+
+print("===== Iris Flower Classification =====")
+
+# User Input
+petal_length = float(input("Enter Petal Length (cm): "))
+petal_width = float(input("Enter Petal Width (cm): "))
+sepal_length = float(input("Enter Sepal Length (cm): "))
+sepal_width = float(input("Enter Sepal Width (cm): "))
+
+# Classification
+if petal_length < 2:
+    flower = "Setosa"
+
+elif petal_length < 5 and petal_width < 1.8:
+    flower = "Versicolor"
+
+else:
+    flower = "Virginica"
+
+# Output
+print("\n----- Result -----")
+print("Sepal Length :", sepal_length, "cm")
+print("Sepal Width  :", sepal_width, "cm")
+print("Petal Length :", petal_length, "cm")
+print("Petal Width  :", petal_width, "cm")
+print("Predicted Flower :", flower)
+
+    OUTPUT:
+ 
+===== Iris Flower Classification =====
+Enter Petal Length (cm): 9
+Enter Petal Width (cm): 7
+Enter Sepal Length (cm): 2.5
+Enter Sepal Width (cm): 3.5
+
+----- Result -----
+Sepal Length : 2.5 cm
+Sepal Width  : 3.5 cm
+Petal Length : 9.0 cm
+Petal Width  : 7.0 cm
+Predicted Flower : Virginica
+

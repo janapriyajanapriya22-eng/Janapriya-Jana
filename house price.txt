@@ -1,0 +1,36 @@
+# House Price Prediction without NumPy or scikit-learn
+
+print("===== House Price Prediction =====")
+
+# User Input
+area = float(input("Enter House Area (sq.ft): "))
+bedrooms = int(input("Enter Number of Bedrooms: "))
+age = int(input("Enter House Age (years): "))
+
+# Simple Price Formula
+price = (area * 5000) + (bedrooms * 300000) - (age * 60000)
+
+# Display Result
+print("\n----- Prediction Result -----")
+print("House Area:", area, "sq.ft")
+print("Bedrooms:", bedrooms)
+print("House Age:", age, "years")
+print("Predicted House Price: ₹", price)
+
+
+
+      OUTPUT :
+
+
+
+===== House Price Prediction =====
+Enter House Area (sq.ft): 88
+Enter Number of Bedrooms: 4
+Enter House Age (years): 29
+
+----- Prediction Result -----
+House Area: 88.0 sq.ft
+Bedrooms: 4
+House Age: 29 years
+Predicted House Price: ₹ -100000.0
+

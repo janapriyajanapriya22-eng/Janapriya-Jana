@@ -1,0 +1,65 @@
+# Student Performance Prediction
+
+print("===== STUDENT PERFORMANCE PREDICTION =====")
+
+# Collect Student Details
+name = input("Enter Student Name: ")
+age = int(input("Enter Age: "))
+department = input("Enter Department: ")
+
+attendance = float(input("Enter Attendance (%): "))
+study_hours = float(input("Enter Study Hours per Day: "))
+assignment = int(input("Enter Assignments Completed: "))
+previous_score = float(input("Enter Previous Exam Score: "))
+final_exam = float(input("Enter Final Exam Score: "))
+
+# Calculate Average Score
+average = (previous_score + final_exam) / 2
+
+# Performance Prediction
+if attendance >= 90 and study_hours >= 5 and assignment >= 8 and average >= 85:
+    performance = "Excellent"
+elif attendance >= 75 and study_hours >= 3 and assignment >= 5 and average >= 70:
+    performance = "Good"
+elif attendance >= 60 and average >= 50:
+    performance = "Average"
+else:
+    performance = "Needs Improvement"
+
+# Display Student Report
+print("\n===== STUDENT REPORT =====")
+print("Name           :", name)
+print("Age            :", age)
+print("Department     :", department)
+print("Attendance     :", attendance, "%")
+print("Study Hours    :", study_hours)
+print("Assignments    :", assignment)
+print("Previous Score :", previous_score)
+print("Final Score    :", final_exam)
+print("Average Score  :", average)
+print("Prediction     :", performance)
+
+
+output :
+    ===== STUDENT PERFORMANCE PREDICTION =====
+Enter Student Name: jegan
+Enter Age: 20
+Enter Department: AI&ML
+Enter Attendance (%): 90
+Enter Study Hours per Day: 6
+Enter Assignments Completed: 8
+Enter Previous Exam Score: 88
+Enter Final Exam Score: 90
+
+===== STUDENT REPORT =====
+Name           : jegan
+Age            : 20
+Department     : AI&ML
+Attendance     : 90.0 %
+Study Hours    : 6.0
+Assignments    : 8
+Previous Score : 88.0
+Final Score    : 90.0
+Average Score  : 89.0
+Prediction     : Excellent
+
